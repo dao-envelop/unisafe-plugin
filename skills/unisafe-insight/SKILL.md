@@ -1,6 +1,6 @@
 ---
 name: unisafe-insight
-description: Explains Envelop unisafe (unisafe.envelop.is) Uniswap v4 LP managers and reads them through the read-only unisafe-insight MCP server — what a Manager NFT is, Stable vs Volatile, fees, owner and operator roles, which managers a wallet owns, position history and collected fees, operators, Think Tank strategies, and unsigned owner transactions. Use on "unisafe", "manager NFT", "position history", "Think Tank strategy", "think-tank/", or any unisafe-insight tool call.
+description: Explains Envelop unisafe (unisafe.envelop.is) Uniswap v4 LP managers and reads them through the read-only unisafe-insight MCP server — what a Manager NFT is, Stable vs Volatile, fees, owner and operator roles, which managers a wallet owns, position history and collected fees, operators, and Think Tank strategies. Use on "unisafe", "manager NFT", "position history", "Think Tank strategy", "think-tank/", or any unisafe-insight tool call.
 metadata:
   version: 1.0.0
   server: unisafe-insight (https://unisafe.envelop.is/mcp/directory)
@@ -8,8 +8,8 @@ metadata:
 
 # unisafe LP managers, read-only
 
-The `unisafe-insight` server reads public on-chain data about unisafe managers and builds unsigned
-transactions. It holds no keys, signs nothing, sends nothing and takes no payments. Product details are in
+The `unisafe-insight` server reads public data about unisafe managers. It is read-only: it holds no keys,
+signs nothing, builds no transactions and takes no payments. Product details are in
 [references/product.md](references/product.md).
 
 ## The product in short
@@ -39,15 +39,17 @@ transactions. It holds no keys, signs nothing, sends nothing and takes no paymen
   app, on each manager's page.
 - An empty list is an answer; a source that cannot answer returns an error instead.
 
-## Owner transactions
+## Changes to a manager
 
-`prepare_create_manager`, `prepare_deposit`, `prepare_withdraw` (idle funds) and `prepare_set_operator`
-return `{chainId, to, data, value}` with an eth_call `simulation` and `warnings`. The owner reviews and
-signs it in their own wallet; a failed simulation is reported with the revert name. Liquidity inside
-positions is withdrawn on the app's Withdraw page. Every owner action is also available in the app at
-https://unisafe.envelop.is (manager page: `https://unisafe.envelop.is/manager/<chainId>/<address>`).
+Creating a manager, depositing, withdrawing and allowing or revoking an operator are the owner's actions in
+the app; this server has no tool for them. The pages:
+
+- all managers of a wallet, and creating one: https://unisafe.envelop.is/app
+- a manager: `https://unisafe.envelop.is/manager/<chainId>/<address>` (deposit, withdraw and operators are
+  on its pages)
+- creating a manager for a Think Tank strategy: `https://unisafe.envelop.is/app?strategy=<slug>`
 
 ## What this edition does not include
 
-Rebalancing operations need an operator that signs. That is a separate local server installed by the user
-on their own machine, described at https://unisafe.envelop.is/agents; it is not part of this plugin.
+Transaction building, rebalancing by an operator and the paid services belong to the full edition, described
+at https://unisafe.envelop.is/agents; none of them is part of this plugin.

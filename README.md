@@ -9,13 +9,13 @@ This is the read-only directory edition of the unisafe plugin. It connects one r
 
 | Part | What it does |
 |---|---|
-| Server `unisafe-insight` | Managers a wallet owns, operators, position history and collected fees, Think Tank strategies, and unsigned owner transactions (create, deposit, withdraw idle funds, allow or revoke an operator) |
+| Server `unisafe-insight` | Five reads: `list_managers` (managers a wallet owns), `list_operators` (a manager's operators), `get_position_history` (positions, collected fees, events), `list_strategies` and `get_strategy` (Think Tank strategies) |
 | Skill `unisafe-insight` | What a manager is, Stable vs Volatile, fees, roles, and how to read the server's answers |
 
-The server holds no keys, signs nothing, sends no transactions and takes no payments. Every transaction it
-builds comes back unsigned with a simulation, for the owner to sign in their own wallet.
+Read-only: the server holds no keys, signs nothing, builds no transactions and takes no payments. Changes to a
+manager — creating, funding, withdrawing, choosing operators — are made by its owner in the app at
+https://unisafe.envelop.is.
 
-The full edition — with a local operator server that signs rebalancing operations with the user's own
-operator key — is described at [unisafe.envelop.is/agents](https://unisafe.envelop.is/agents).
+The full edition — with transaction building, paid services and a local operator server — is described at [unisafe.envelop.is/agents](https://unisafe.envelop.is/agents).
 
 [Privacy](https://unisafe.envelop.is/privacy) · [Terms](https://unisafe.envelop.is/terms) · License: MIT

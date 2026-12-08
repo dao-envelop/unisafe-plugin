@@ -24,8 +24,7 @@ A Stable pool whose price has left its fixed range takes no new two-sided deposi
 ## Roles
 
 - **Owner** (the NFT holder): creates, funds, withdraws, allows or revokes operators, sets the price oracle.
-  Owner actions are signed by the owner's wallet — in the app, or as an unsigned transaction from the
-  `prepare_*` tools of this server.
+  Owner actions are made by the owner's wallet in the app.
 - **Operator** (an address the owner allowed): allocates idle balance, recenters, moves, claims and
   reinvests — one operation per transaction. The contract never lets an operator withdraw, change the
   oracle or add another operator. Operator swaps and adds are checked against a Chainlink price by the
