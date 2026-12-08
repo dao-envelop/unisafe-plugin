@@ -1,13 +1,13 @@
 {
-  "name": "unisafe",
+  "name": "unisafe-insight",
   "version": "1.10.1",
-  "description": "Operate Envelop unisafe Uniswap v4 LP managers from your agent: the envelop-mcp-lp skill, the hosted read server (history, pool ranking, Think Tank strategies, the cloud executor that runs a manager for you where nothing local can sign) and the local MCP operator server that signs (allocate, recenter, move liquidity, claim fees, reinvest).",
+  "description": "Read-only access to Envelop unisafe Uniswap v4 LP managers: which managers a wallet owns, position history and collected fees, operators, pools ranked by fee APR, Think Tank strategies, USD prices and gas cost, and unsigned owner transactions to sign in your own wallet. No keys, no payments.",
   "author": {
     "name": "Envelop",
     "url": "https://envelop.is"
   },
-  "homepage": "https://unisafe.envelop.is",
-  "repository": "https://gitlab.com/envelop/protocol-v2/stablelp-ui",
+  "homepage": "https://unisafe.envelop.is/agents",
+  "repository": "https://github.com/dao-envelop/unisafe-plugin",
   "license": "MIT",
   "keywords": [
     "uniswap",
@@ -23,12 +23,5 @@
     "./.mcp.json"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://unisafe.envelop.is/privacy",
-  "network": {
-    "hosts": [
-      "unisafe.envelop.is",
-      "gitlab.com",
-      "registry.npmjs.org"
-    ]
-  }
+  "privacyPolicyUrl": "https://unisafe.envelop.is/privacy"
 }
