@@ -9,7 +9,7 @@ This is the read-only directory edition of the unisafe plugin. It connects one r
 
 | Part | What it does |
 |---|---|
-| Server `unisafe-insight` | Managers a wallet owns, operators, position history and collected fees, pools ranked by 24h fee APR, move figures, USD prices and gas cost, Think Tank strategies, and unsigned owner transactions (create, deposit, withdraw idle funds, allow or revoke an operator) |
+| Server `unisafe-insight` | Managers a wallet owns, operators, position history and collected fees, Think Tank strategies, and unsigned owner transactions (create, deposit, withdraw idle funds, allow or revoke an operator) |
 | Skill `unisafe-insight` | What a manager is, Stable vs Volatile, fees, roles, and how to read the server's answers |
 
 The server holds no keys, signs nothing, sends no transactions and takes no payments. Every transaction it

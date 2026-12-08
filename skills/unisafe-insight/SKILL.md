@@ -1,6 +1,6 @@
 ---
 name: unisafe-insight
-description: Explains Envelop unisafe (unisafe.envelop.is) Uniswap v4 LP managers and reads them through the read-only unisafe-insight MCP server — what a Manager NFT is, Stable vs Volatile, fees, owner and operator roles, which managers a wallet owns, position history and collected fees, operators, which of a manager's pools has the highest fee APR, Think Tank strategies, prices and gas, and unsigned owner transactions. Use on "unisafe", "manager NFT", "position history", "which pool pays best", "Think Tank strategy", "think-tank/", or any unisafe-insight tool call.
+description: Explains Envelop unisafe (unisafe.envelop.is) Uniswap v4 LP managers and reads them through the read-only unisafe-insight MCP server — what a Manager NFT is, Stable vs Volatile, fees, owner and operator roles, which managers a wallet owns, position history and collected fees, operators, Think Tank strategies, and unsigned owner transactions. Use on "unisafe", "manager NFT", "position history", "Think Tank strategy", "think-tank/", or any unisafe-insight tool call.
 metadata:
   version: 1.0.0
   server: unisafe-insight (https://unisafe.envelop.is/mcp/directory)
@@ -31,15 +31,12 @@ transactions. It holds no keys, signs nothing, sends nothing and takes no paymen
 | Which managers does this wallet own? | `list_managers(owner)` |
 | Who may operate this manager? | `list_operators(chainId, manager)` |
 | What has a position earned, and when did it open? | `get_position_history(chainId, manager, salt?)` |
-| Which of the manager's pools has the highest fee APR? | `rank_pools(chainId, manager)` |
-| Would moving a position be worth it? | `suggest_move(chainId, manager, salt)` — figures only |
-| Prices, gas, cost of an operation | `get_prices(chainId, tokens?)` |
 | Strategies | `list_strategies`, `get_strategy(id)` |
 
 - Amounts are raw base units as decimal strings (USDC 1.5 = `"1500000"`).
 - History answers carry `source` and `indexed_to_block`; an index behind the block in question says so.
-- Pool APR is a 24-hour figure about the pool, not the user's return. A backtest or paper run of a strategy
-  is a test result, not a forecast.
+- A backtest or paper run of a strategy is a test result, not a forecast. Live pool APRs are shown in the
+  app, on each manager's page.
 - An empty list is an answer; a source that cannot answer returns an error instead.
 
 ## Owner transactions
