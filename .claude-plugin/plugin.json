@@ -1,0 +1,34 @@
+{
+  "name": "unisafe",
+  "version": "1.10.1",
+  "description": "Operate Envelop unisafe Uniswap v4 LP managers from your agent: the envelop-mcp-lp skill, the hosted read server (history, pool ranking, Think Tank strategies, the cloud executor that runs a manager for you where nothing local can sign) and the local MCP operator server that signs (allocate, recenter, move liquidity, claim fees, reinvest).",
+  "author": {
+    "name": "Envelop",
+    "url": "https://envelop.is"
+  },
+  "homepage": "https://unisafe.envelop.is",
+  "repository": "https://gitlab.com/envelop/protocol-v2/stablelp-ui",
+  "license": "MIT",
+  "keywords": [
+    "uniswap",
+    "uniswap-v4",
+    "liquidity",
+    "defi",
+    "stablecoin",
+    "envelop",
+    "unisafe",
+    "mcp"
+  ],
+  "mcpServers": [
+    "./.mcp.json"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://unisafe.envelop.is/privacy",
+  "network": {
+    "hosts": [
+      "unisafe.envelop.is",
+      "gitlab.com",
+      "registry.npmjs.org"
+    ]
+  }
+}
