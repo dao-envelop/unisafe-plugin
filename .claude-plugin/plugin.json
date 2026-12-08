@@ -23,5 +23,7 @@
     "./.mcp.json"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://unisafe.envelop.is/privacy"
+  "privacyPolicyUrl": "https://unisafe.envelop.is/privacy",
+  "supportUrl": "mailto:tech@niftsy.io",
+  "documentationUrl": "https://unisafe.envelop.is/agents#directory"
 }
