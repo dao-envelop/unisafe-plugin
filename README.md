@@ -4,7 +4,7 @@
 that provide liquidity to Uniswap v4 pools and earn trading fees. **Stable** keeps one fixed range per
 stablecoin pool; **Volatile** lets the owner choose ranges and recenter.
 
-This is the read-only directory edition of the unisafe plugin. It connects one remote MCP server,
+This is the read-only directory edition of the unisafe plugin. Its server is listed in the Claude directory: https://claude.ai/directory/connectors/unisafe. It connects one remote MCP server,
 `https://unisafe.envelop.is/mcp/directory` (Streamable HTTP, no authentication), and one skill.
 
 | Part | What it does |
