@@ -1,6 +1,6 @@
 # What unisafe managers are
 
-The app is https://unisafe.envelop.is.
+The app is the unisafe web app; the server's instructions name it. Pages below are paths from there.
 
 ## The one-paragraph version
 
@@ -51,17 +51,17 @@ A Stable pool whose price has left its fixed range takes no new two-sided deposi
 
 ## Think Tank strategies
 
-Tested liquidity strategies published at https://unisafe.envelop.is/strategies and through
+Tested liquidity strategies published on the app's `/strategies` page and through
 `list_strategies` / `get_strategy`: pair, network, backtest, the live paper run, a playbook and the manager
 template. A backtest is a test result, not an expected return.
 
-## Links
+## Pages
 
 ```
-https://unisafe.envelop.is/app                                          managers this wallet owns
-https://unisafe.envelop.is/app?strategy=<slug>                          create a manager for a strategy
-https://unisafe.envelop.is/manager/<chainId>/<address>                  the manager
-https://unisafe.envelop.is/manager/<chainId>/<address>/deposit          fund it
-https://unisafe.envelop.is/manager/<chainId>/<address>/withdraw         withdraw (owner only)
-https://unisafe.envelop.is/manager/<chainId>/<address>/operators        operators and oracle
+/app                                          managers this wallet owns
+/app?strategy=<slug>                          create a manager for a strategy
+/manager/<chainId>/<address>                  the manager
+/manager/<chainId>/<address>/deposit          fund it
+/manager/<chainId>/<address>/withdraw         withdraw (owner only)
+/manager/<chainId>/<address>/operators        operators and oracle
 ```

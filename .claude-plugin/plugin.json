@@ -19,11 +19,8 @@
     "unisafe",
     "mcp"
   ],
-  "mcpServers": [
-    "./.mcp.json"
-  ],
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://unisafe.envelop.is/privacy",
-  "supportUrl": "mailto:tech@niftsy.io",
+  "supportUrl": "https://github.com/dao-envelop/unisafe-plugin/issues",
   "documentationUrl": "https://unisafe.envelop.is/agents#directory"
 }

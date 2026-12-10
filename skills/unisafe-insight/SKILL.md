@@ -1,9 +1,9 @@
 ---
 name: unisafe-insight
-description: Explains Envelop unisafe (unisafe.envelop.is) Uniswap v4 LP managers and reads them through the read-only unisafe-insight MCP server — what a Manager NFT is, Stable vs Volatile, fees, owner and operator roles, which managers a wallet owns, position history and collected fees, operators, and Think Tank strategies. Use on "unisafe", "manager NFT", "position history", "Think Tank strategy", "think-tank/", or any unisafe-insight tool call.
+description: Explains Envelop unisafe Uniswap v4 LP managers and reads them through the read-only unisafe-insight MCP server — what a Manager NFT is, Stable vs Volatile, fees, owner and operator roles, which managers a wallet owns, position history and collected fees, operators, and Think Tank strategies. Use on "unisafe", "manager NFT", "position history", "Think Tank strategy", "think-tank/", or any unisafe-insight tool call.
 metadata:
-  version: 1.0.0
-  server: unisafe-insight (https://unisafe.envelop.is/mcp/directory)
+  version: 1.0.1
+  server: unisafe-insight (remote, read-only)
 ---
 
 # unisafe LP managers, read-only
@@ -42,14 +42,14 @@ signs nothing, builds no transactions and takes no payments. Product details are
 ## Changes to a manager
 
 Creating a manager, depositing, withdrawing and allowing or revoking an operator are the owner's actions in
-the app; this server has no tool for them. The pages:
+the unisafe app; this server has no tool for them. The server's instructions name the app; its pages, as
+paths from there:
 
-- all managers of a wallet, and creating one: https://unisafe.envelop.is/app
-- a manager: `https://unisafe.envelop.is/manager/<chainId>/<address>` (deposit, withdraw and operators are
-  on its pages)
-- creating a manager for a Think Tank strategy: `https://unisafe.envelop.is/app?strategy=<slug>`
+- all managers of a wallet, and creating one: `/app`
+- a manager: `/manager/<chainId>/<address>` (deposit, withdraw and operators are on its pages)
+- creating a manager for a Think Tank strategy: `/app?strategy=<slug>`
 
 ## What this edition does not include
 
 Transaction building, rebalancing by an operator and the paid services belong to the full edition, described
-at https://unisafe.envelop.is/agents; none of them is part of this plugin.
+on the app's `/agents` page; none of them is part of this plugin.
