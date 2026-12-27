@@ -1,14 +1,14 @@
 ---
 name: unisafe-insight
-description: Explains Envelop unisafe Uniswap v4 LP managers and reads them through the read-only unisafe-insight MCP server — what a Manager NFT is, Stable vs Volatile, fees, owner and operator roles, which managers a wallet owns, position history and collected fees, operators, and Think Tank strategies. Use on "unisafe", "manager NFT", "position history", "Think Tank strategy", "think-tank/", or any unisafe-insight tool call.
+description: Explains Depilot Uniswap v4 LP managers and reads them through the read-only unisafe-insight MCP server — what a Manager NFT is, Stable vs Volatile, fees, owner and operator roles, which managers a wallet owns, position history and collected fees, operators, and Think Tank strategies. Use on "Depilot", "manager NFT", "position history", "Think Tank strategy", "think-tank/", or any unisafe-insight tool call.
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   server: unisafe-insight (remote, read-only)
 ---
 
-# unisafe LP managers, read-only
+# Depilot LP managers, read-only
 
-The `unisafe-insight` server reads public data about unisafe managers. It is read-only: it holds no keys,
+The `unisafe-insight` server reads public data about Depilot managers. It is read-only: it holds no keys,
 signs nothing, builds no transactions and takes no payments. Product details are in
 [references/product.md](references/product.md).
 
@@ -42,7 +42,7 @@ signs nothing, builds no transactions and takes no payments. Product details are
 ## Changes to a manager
 
 Creating a manager, depositing, withdrawing and allowing or revoking an operator are the owner's actions in
-the unisafe app; this server has no tool for them. The server's instructions name the app; its pages, as
+the Depilot app; this server has no tool for them. The server's instructions name the app; its pages, as
 paths from there:
 
 - all managers of a wallet, and creating one: `/app`

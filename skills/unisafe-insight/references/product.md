@@ -1,6 +1,6 @@
-# What unisafe managers are
+# What Depilot managers are
 
-The app is the unisafe web app; the server's instructions name it. Pages below are paths from there.
+The app is the Depilot web app; the server's instructions name it. Pages below are paths from there.
 
 ## The one-paragraph version
 

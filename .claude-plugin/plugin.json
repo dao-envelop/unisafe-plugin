@@ -1,12 +1,13 @@
 {
   "name": "unisafe-insight",
+  "displayName": "Depilot Insight",
   "version": "1.12.0",
-  "description": "Read-only data on Envelop unisafe Uniswap v4 LP managers: which managers a wallet owns, their operators, position history and collected fees, and Think Tank strategies. No keys, no transactions, no payments.",
+  "description": "Read-only data on Depilot Uniswap v4 LP managers (formerly unisafe): which managers a wallet owns, their operators, position history and collected fees, and Think Tank strategies. No keys, no transactions, no payments.",
   "author": {
-    "name": "Envelop",
-    "url": "https://envelop.is"
+    "name": "iber.dev",
+    "url": "https://iber.dev"
   },
-  "homepage": "https://unisafe.envelop.is/agents",
+  "homepage": "https://depilot.work/agents",
   "repository": "https://github.com/dao-envelop/unisafe-plugin",
   "license": "MIT",
   "keywords": [
@@ -15,12 +16,11 @@
     "liquidity",
     "defi",
     "stablecoin",
-    "envelop",
-    "unisafe",
+    "depilot",
     "mcp"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://unisafe.envelop.is/privacy",
+  "privacyPolicyUrl": "https://depilot.work/privacy",
   "supportUrl": "https://github.com/dao-envelop/unisafe-plugin/issues",
-  "documentationUrl": "https://unisafe.envelop.is/agents#directory"
+  "documentationUrl": "https://depilot.work/agents#directory"
 }
