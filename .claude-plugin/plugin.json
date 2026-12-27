@@ -1,7 +1,7 @@
 {
   "name": "unisafe-insight",
   "displayName": "Depilot Insight",
-  "version": "1.12.0",
+  "version": "1.13.0",
   "description": "Read-only data on Depilot Uniswap v4 LP managers (formerly unisafe): which managers a wallet owns, their operators, position history and collected fees, and Think Tank strategies. No keys, no transactions, no payments.",
   "author": {
     "name": "iber.dev",
